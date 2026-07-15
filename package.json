@@ -14,14 +14,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/osvaldo-ojeda/jueves-ya-tp2-a.git"
+    "url": "git+https://github.com/pedrocugat/FinalTP2.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Pedro Cugat",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/osvaldo-ojeda/jueves-ya-tp2-a/issues"
+    "url": "https://github.com/pedrocugat/FinalTP2/issues"
   },
-  "homepage": "https://github.com/osvaldo-ojeda/jueves-ya-tp2-a#readme"
+  "homepage": "https://github.com/pedrocugat/FinalTP2#readme"
 }

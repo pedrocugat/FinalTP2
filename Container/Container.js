@@ -1,8 +1,10 @@
-import Controller from "../Controlller/Controller.js"
-import Service from "../Services/Sevice.js"
+import Controller from "../Controller/Controller.js";
+import Service from "../Services/Service.js";
+import SensorDAO from "../DAO/SensorDAO.js";
 
-const service= new Service()
-const controller= new Controller(service)
+const sensorDAO = new SensorDAO();
+const service = new Service(sensorDAO);
+const controller = new Controller(service);
 
+export default controller;
 
-export  default controller
